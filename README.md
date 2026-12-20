@@ -65,5 +65,4 @@ sudo ./venv/bin/python sniffer.py -c 20
 
 ## Disclaimer
 
-This project is intended for educational purposes and
-authorized network monitoring only.
+Just for learning and testing on networks you actually own (or have permission to monitor). Don't use this on random Wi-Fi or unauthorized systems.
